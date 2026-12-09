@@ -2,6 +2,5 @@
 
 use Illuminate\Support\Facades\Route;
 
-Route::get('/', function () {
-    return view('welcome');
-});
+// Frontend LTrans disajikan statis dari public/app (http://localhost:8000/app/)
+Route::redirect('/', '/app/');
